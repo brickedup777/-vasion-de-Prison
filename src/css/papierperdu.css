@@ -1,0 +1,26 @@
+* {
+  font-family: "Protest Guerrilla", sans-serif;
+}
+h1 {
+  font-size: 100px;
+  color: white;
+  text-align: center;
+  border-style: outset;
+  border-color: black;
+  background-color: rgba(0, 0, 0, 0.639);
+  border-radius: 10px;
+}
+body {
+  background-image: url(../../assets/image/papierperdu.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+a {
+  border-style: outset;
+  padding: 55px 90px;
+  position: absolute;
+  left: 1305px;
+  top: 780px;
+  opacity: 0;
+}
+

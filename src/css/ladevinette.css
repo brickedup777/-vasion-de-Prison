@@ -1,0 +1,40 @@
+* {
+  font-family: "Protest Guerrilla", sans-serif;
+}
+
+body {
+  background-image: url(../../assets/image/ladevinette.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+h1 {
+  font-size: 100px;
+  color: white;
+  border-style: outset;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.648);
+}
+h2 {
+  color: white;
+  font-size: 50px;
+}
+a {
+  margin: 50px;
+  font-size: 50px;
+  text-decoration: none;
+  color: white;
+  border-style: outset;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.685);
+  padding: 10px;
+}
+a:hover {
+  color: yellow;
+  padding: 15px;
+}
+section {
+  background-color: rgba(0, 0, 0, 0.674);
+  border-style: none;
+  border-radius: 10px;
+  padding: 100px;
+}

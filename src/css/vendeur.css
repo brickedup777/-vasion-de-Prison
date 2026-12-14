@@ -1,0 +1,39 @@
+* {
+  font-family: "Protest Guerrilla", sans-serif;
+}
+body {
+  background-image: url(../../assets/image/Vendeur.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+h1 {
+  font-size: 100px;
+  color: white;
+  text-align: center;
+  border-style: outset;
+  border-color: black;
+  background-color: rgba(0, 0, 0, 0.639);
+  border-radius: 10px;
+}
+a {
+  color: white;
+  border-style: none;
+  background-color: rgba(0, 0, 0, 0.852);
+  padding: 50px;
+  font-size: 50px;
+  text-decoration: none;
+}
+a:hover {
+  color: yellow;
+  padding: 65px;
+}
+section {
+  position: absolute;
+  top: 150px;
+  left: 2000px;
+}
+p {
+  margin: 100px;
+  font-size: 50px;
+  color: white;
+}

@@ -1,0 +1,44 @@
+* {
+  font-family: "Protest Guerrilla", sans-serif;
+}
+
+body {
+  text-align: center;
+  background-image: url(../../assets/image/indicecache.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+h1 {
+  font-size: 100px;
+  color: white;
+  border-style: outset;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.648);
+}
+h2 {
+  color: white;
+  border-style: outset;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.648);
+  font-size: 50px;
+}
+a {
+  margin: 50px;
+  font-size: 50px;
+  text-decoration: none;
+  color: white;
+  border-style: outset;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.685);
+  padding: 10px;
+}
+section {
+  position: absolute;
+  left: 1100px;
+  top: 650px;
+}
+a:hover {
+  color: yellow;
+  padding: 15px;
+}
